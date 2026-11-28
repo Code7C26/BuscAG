@@ -1,0 +1,122 @@
+[
+  {
+    "id": "scene-01",
+    "duration": 45,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 1 / 6 EXPERIMENTO 001¿Cuánto tardarías en recuperar algo que perdiste?Pensá en algo que te importaba.QUIEN BUSCAQUIEN ENCUENTRAENCONTRARNOS HACE LA DIFERENCIA.01 / 24"
+  },
+  {
+    "id": "scene-02",
+    "duration": 45,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 1 / 6 ACTO I · EL EXPERIMENTODos personas. Un mismo objetivo.Quien pierde. Quien encuentra.QUIEN BUSCAQUIEN ENCUENTRAENCONTRARNOS HACE LA DIFERENCIA.02 / 24"
+  },
+  {
+    "id": "scene-03",
+    "duration": 60,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 1 / 6 ACTO I · EL EXPERIMENTOBuscAG. Encontrarnos hace la diferencia.Valentino Mamonde + Germán LujánValentinoDESARROLLO + INVESTIGACIÓNGermánMARKETING + DOCUMENTACIÓNENCONTRARNOS HACE LA DIFERENCIA.03 / 24"
+  },
+  {
+    "id": "scene-04",
+    "duration": 90,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 2 / 6 ACTO II · EL PÚBLICO DECIDE¿Dónde buscarías primero?El público decide.ENSAYO · DATOS FICTICIOS16 ficticios01 Redes sociales50%02 Grupos de WhatsApp31%03 Volver al lugar19%Enlace pendienteEscaneá para participarServicio HTTPS pendiente o desconectado.La próxima conexión.Una respuesta por sesión.Sin nombre ni correo.ENCONTRARNOS HACE LA DIFERENCIA.04 / 24"
+  },
+  {
+    "id": "scene-05",
+    "duration": 60,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 2 / 6 ACTO II · EL PÚBLICO DECIDEUna publicación útil.Los datos que hacen posible la búsqueda.01Perdido o encontrado02Foto + título + descripción03Categoría + fecha04Lugar confirmadoCAMPO 1 / PUBLICACIÓNPerdido o encontradoCAMPO 2 / PUBLICACIÓNFoto + título + descripciónCAMPO 3 / PUBLICACIÓNCategoría + fechaCAMPO 4 / PUBLICACIÓNLugar confirmadoENCONTRARNOS HACE LA DIFERENCIA.05 / 24"
+  },
+  {
+    "id": "scene-06",
+    "duration": 60,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 2 / 6 ACTO II · EL PÚBLICO DECIDEEncontrar sin recorrer todo.Búsqueda y filtros que se pueden combinar.01Texto + categoría + estado02Zona + fechas + autoría03Recientes / antiguas / distanciaBuscAG / interfaz del repositorioINTERFAZ REAL · BACKEND Y DATOS SINTÉTICOSENCONTRARNOS HACE LA DIFERENCIA.06 / 24"
+  },
+  {
+    "id": "scene-07",
+    "duration": 60,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 3 / 6 ACTO III · LA SORPRESA PRINCIPAL¿Qué buscamos juntos?Ustedes eligen el caso de la demo.ENSAYO · DATOS FICTICIOS16 ficticios01 Auriculares50%02 Llaves31%03 Billetera19%Enlace pendienteEscaneá para participarServicio HTTPS pendiente o desconectado.La próxima conexión.Una respuesta por sesión.Sin nombre ni correo.ENCONTRARNOS HACE LA DIFERENCIA.07 / 24"
+  },
+  {
+    "id": "scene-08",
+    "duration": 105,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 3 / 6 ACTO III · LA SORPRESA PRINCIPALPublicar. Editar. Gestionar.Cuenta A · publicación y perfil.01Guardar y volver a abrir02Mi perfil → Mis publicaciones03Editar sólo lo propioDEMO REAL · PASO 1 / 4PUBLICAR → PERFIL → EDITARCAPTURA DE INTERFAZ · DATOS SINTÉTICOSAbrir el MVP de prueba ↗La evidencia se comprueba en dos sesiones reales. Esta visual no prueba una operación.ENCONTRARNOS HACE LA DIFERENCIA.08 / 24"
+  },
+  {
+    "id": "scene-09",
+    "duration": 105,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 3 / 6 ACTO III · LA SORPRESA PRINCIPALBuscar también es ubicar.Cuenta B · búsqueda, filtros y mapa.01Texto y filtros combinados02Marcadores → ficha del objeto03Hallazgo desde otra cuentaDEMO REAL · PASO 2 / 4BUSCAR → FILTRAR → MAPACAPTURA DE INTERFAZ · DATOS SINTÉTICOSAbrir el MVP de prueba ↗La evidencia se comprueba en dos sesiones reales. Esta visual no prueba una operación.ENCONTRARNOS HACE LA DIFERENCIA.09 / 24"
+  },
+  {
+    "id": "scene-10",
+    "duration": 105,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 3 / 6 ACTO III · LA SORPRESA PRINCIPALCoincidencias y conversación.Comparar primero. Contactar después.01Categoría + texto + distancia + fecha02Índice orientativo y motivos03Chat de esa publicaciónDEMO REAL · PASO 3 / 4COMPARAR → CHAT → RESPONDERCAPTURA DE INTERFAZ · DATOS SINTÉTICOSAbrir el MVP de prueba ↗La evidencia se comprueba en dos sesiones reales. Esta visual no prueba una operación.ENCONTRARNOS HACE LA DIFERENCIA.10 / 24"
+  },
+  {
+    "id": "scene-11",
+    "duration": 105,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 3 / 6 ACTO III · LA SORPRESA PRINCIPALDel aviso a la recuperación.Avisos internos y confirmación de entrega.01Avisos → publicación o conversación02Leído y sin leer03Solicitar → aceptar o rechazarDEMO REAL · PASO 4 / 4ASolicitarBAceptar o rechazarAVISO → CONFIRMACIÓN DE ENTREGALA ENTREGA NECESITA CONFIRMACIÓN REALAbrir el MVP de prueba ↗La evidencia se comprueba en dos sesiones reales. Esta visual no prueba una operación.ENCONTRARNOS HACE LA DIFERENCIA.11 / 24"
+  },
+  {
+    "id": "scene-12",
+    "duration": 60,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 4 / 6 ACTO IV · LO QUE EL PÚBLICO NO VEEntramos al sistema.React + TypeScript + Vite + Supabase.01INTERFAZReact · TypeScript · Vite02LÓGICACoincidencias · mensajes03DATOSSupabase · PostgreSQL04SEGURIDADAuth · RLSENCONTRARNOS HACE LA DIFERENCIA.12 / 24"
+  },
+  {
+    "id": "scene-13",
+    "duration": 60,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 4 / 6 ACTO IV · LO QUE EL PÚBLICO NO VEUna sugerencia. Reglas visibles.El criterio se puede explicar y revisar.CÓDIGO AUTÉNTICO / MATCHER.TS // Si alguno está recuperado o ambos tienen el mismo estado, no hacemos match if (lostItem.status !== 'perdido' || foundItem.status !== 'encontrado') { return null; }La sugerencia no prueba propiedad.ENCONTRARNOS HACE LA DIFERENCIA.13 / 24"
+  },
+  {
+    "id": "scene-14",
+    "duration": 60,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 4 / 6 ACTO IV · LO QUE EL PÚBLICO NO VELa respuesta que no llegó.Guardar una vez. Confirmar antes de anunciar éxito.01Enviar02Respuesta incierta03Reintentar la misma acciónIdentidad del intento + confirmaciónENCONTRARNOS HACE LA DIFERENCIA.14 / 24"
+  },
+  {
+    "id": "scene-15",
+    "duration": 60,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 4 / 6 ACTO IV · LO QUE EL PÚBLICO NO VESeguridad que se comprueba.Cada cuenta opera dentro de sus permisos.01LOCALReglas y contratos02NAVEGADORInterfaz con fixtures03REALCuentas y dispositivosUna prueba siempre tiene un alcance.ENCONTRARNOS HACE LA DIFERENCIA.15 / 24"
+  },
+  {
+    "id": "scene-16",
+    "duration": 60,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 5 / 6 ACTO V · ¿Y SI ESTO FUERA MÁS GRANDE?La utilidad antes que el cobro.Base gratuita y opciones comerciales propuestas.PUBLICAR + BUSCARGRATISDestacadosOpcionales · propuestaPatrocinios B2BInterés por validarMODELO COMERCIAL PROPUESTOENCONTRARNOS HACE LA DIFERENCIA.16 / 24"
+  },
+  {
+    "id": "scene-17",
+    "duration": 60,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 5 / 6 ACTO V · ¿Y SI ESTO FUERA MÁS GRANDE?Poner números es diseñar.Presupuesto del informe · pesos argentinos.01180 h · $1.730.700 de desarrollo02Fijo: $39.250 por mes03$479.500 al año, con dominioDESARROLLO WEB · PRESUPUESTO$1.730.700180 horas estimadas$39.250ARS / mes$479.500ARS / año · incluye dominioEstimaciones del informe. No gastos ejecutados.ENCONTRARNOS HACE LA DIFERENCIA.17 / 24"
+  },
+  {
+    "id": "scene-18",
+    "duration": 45,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 5 / 6 ACTO V · ¿Y SI ESTO FUERA MÁS GRANDE?Crecer después de probar.Primero un piloto. Después, más alcance.Una comunidadVarias localidadesArgentinaVISIÓN FUTURA · CONEXIONES ILUSTRATIVASENCONTRARNOS HACE LA DIFERENCIA.18 / 24"
+  },
+  {
+    "id": "scene-19",
+    "duration": 45,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 5 / 6 ACTO V · ¿Y SI ESTO FUERA MÁS GRANDE?Construir. Revisar. Documentar.Git + tareas + pruebas + documentación.01Investigar02Programar03Probar04DocumentarGit conserva las decisiones.Tablero FAT real: pendiente de enlazar.ENCONTRARNOS HACE LA DIFERENCIA.19 / 24"
+  },
+  {
+    "id": "scene-20",
+    "duration": 60,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 5 / 6 ACTO V · ¿Y SI ESTO FUERA MÁS GRANDE?The original film.Video original de Valentino y Germán.Video publicitario BuscAG — pendiente de incorporar60 segundos · Valentino + Germán · audio originalENCONTRARNOS HACE LA DIFERENCIA.20 / 24"
+  },
+  {
+    "id": "scene-21",
+    "duration": 30,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 5 / 6 ACTO V · ¿Y SI ESTO FUERA MÁS GRANDE?La marca sale de la pantalla.Materiales que llevan a BuscAG.01Flyer + stickers QR + tarjetas02Credenciales + indumentaria + standBuscAG¿Lo perdiste?Conectemos.PROPUESTA EDITABLE · BUSCAGEncontrarnoshace la diferencia.ENCONTRARNOS HACE LA DIFERENCIA.21 / 24"
+  },
+  {
+    "id": "scene-22",
+    "duration": 30,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 6 / 6 ACTO VI · EL FINAL INESPERADO¿Cuánto tardarías en recuperar algo que perdiste?Ahora conocemos el recorrido.¿Cuánto tardarías en recuperar algo que perdiste?¿Y si encontrarlofuera mucho más fácil?ENCONTRARNOS HACE LA DIFERENCIA.22 / 24"
+  },
+  {
+    "id": "scene-23",
+    "duration": 45,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 6 / 6 ACTO VI · EL FINAL INESPERADOProbalo. Revisalo. Mejorémoslo.Web + código + documentación.01Probar el recorrido02Revisar el código03Compartir mejoras concretasWeb de BuscAGGitHub · requiere accesoREADME técnico ↗Manual de usuario ↗Informe completo ↗ENCONTRARNOS HACE LA DIFERENCIA.23 / 24"
+  },
+  {
+    "id": "scene-24",
+    "duration": 45,
+    "text": "BuscAGTHE EXPERIMENT PRESENTACIÓN FINALACTO 6 / 6 ACTO VI · EL FINAL INESPERADO¿Y si encontrarlo fuera mucho más fácil?Encontrarnos hace la diferencia.ENCONTRARNOS HACE LA DIFERENCIA.24 / 24Abrí BuscAGGitHub · requiere acceso"
+  }
+]

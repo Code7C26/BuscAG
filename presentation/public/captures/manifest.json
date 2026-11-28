@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "mode": "real_ui_synthetic_backend",
+  "app_tree": "7efa4510370a15ec95b8b26cad0f1fe56cb0bb76",
+  "source_files": [
+    "Header",
+    "ItemCard",
+    "PublishModal",
+    "AdvancedSearch",
+    "MapView",
+    "MatchesView",
+    "ContactModal",
+    "RecoveryPanel"
+  ],
+  "captures": [
+    "auth",
+    "home-desktop",
+    "item-card",
+    "home-phone",
+    "publish",
+    "search",
+    "filters",
+    "map",
+    "matches",
+    "comparison",
+    "chat",
+    "recovery-pending",
+    "recovery-confirmed"
+  ],
+  "real_credentials": false,
+  "external_network": "intercepted and fulfilled or aborted",
+  "map": "original illustrative tiles; actual Leaflet controls",
+  "simulated_recovery": "confirmed",
+  "mock_calls": 18,
+  "updated_captures": {
+    "app_tree": "7d4e52a8e4d7ddd7e609d536fc8c2aab826b54e1",
+    "files": [
+      "home-desktop.png",
+      "home-phone.png"
+    ],
+    "backend": "local synthetic fixtures"
+  }
+}

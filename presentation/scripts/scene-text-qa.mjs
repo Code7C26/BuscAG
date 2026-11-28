@@ -22,9 +22,7 @@ try {
   const recorded = [];
   for (const scene of project.scenes) {
     assert.ok((await context.request.post(origin+'/api/admin/control',{data:{action:'scene',id:scene.id}})).ok());
-    const ordinal = String(recorded.length+1).padStart(2,'0');
-    const current = page.locator('.slide-footer > span:last-child').filter({hasText:new RegExp('^'+ordinal+'\\s*/')});
-    const root = page.locator('.slide').filter({has:current});
+    const root = page.locator(`.slide[data-scene-id="${scene.id}"]`);
     await root.waitFor({state:'attached'});
     const text = await root.evaluate(el => el.textContent.replace(/\s+/g,' ').trim());
     recorded.push({id:scene.id, duration:scene.duration, text});

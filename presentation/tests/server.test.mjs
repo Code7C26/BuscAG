@@ -333,11 +333,11 @@ test('controles concurrentes se guardan ordenadamente sin perder cambios',async(
 test('cero votos y empate no producen un ganador ficticio',async()=>harness(async({request,origin})=>{await request('/api/admin/control','POST',{action:'rehearsal',value:false});await request('/api/admin/control','POST',{action:'poll',id:'search',open:true,reveal:true});assert.deepEqual((await request('/api/state')).body.polls[0].winners,[]);for(const choice of [0,1])await fetch(origin+'/api/vote',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({poll:'search',choice})});assert.deepEqual((await request('/api/state')).body.polls[0].winners,[0,1]);}));
 test('aula: seis actos exactos, encuestas en actos II/III y video 21:30–22:30',()=>{assert.deepEqual([1,2,3,4,5,6].map(act=>seed.scenes.filter(s=>s.act===act).reduce((n,s)=>n+s.duration,0)),[150,210,480,240,300,120]);let at=0;const polls=[];for(const scene of seed.scenes){if(scene.kind==='poll')polls.push({id:scene.pollId,at,act:scene.act});at+=scene.duration;}assert.deepEqual(polls,[{id:'search',at:150,act:2},{id:'object',at:360,act:3}]);const broken=structuredClone(seed);broken.scenes[0].duration+=10;broken.scenes[3].duration-=10;assert.equal(timing(broken).total,1500);assert.equal(timing(broken).valid,false,'no alcanza sumar 25 min si se desplaza un acto');});
 
-test('contenido 25 min: plan, pantalla y guion privado coordinados; reparto equilibrado y legado intacto',async()=>{
+test('guion 25 min: intervenciones, acciones y reparto preservados tras editar la pantalla',async()=>{
  const plan=JSON.parse(await readFile(new URL('../docs/content-25.json',import.meta.url),'utf8'));
  let t=0;const speakers={Valentino:0,Germán:0};assert.equal(plan.scenes.length,24);
  for(const [i,item]of plan.scenes.entries()){
-  const scene=seed.scenes[i];assert.equal(item.number,i+1);assert.equal(scene.title,item.title);assert.equal(scene.subtitle,item.subtitle);assert.deepEqual(scene.bullets,item.bullets);assert.equal(scene.duration,item.interventions.reduce((n,p)=>n+p.seconds,0));
+  const scene=seed.scenes[i];assert.equal(item.number,i+1);assert.equal(scene.id,`scene-${String(i+1).padStart(2,"0")}`);assert.equal(scene.duration,item.interventions.reduce((n,p)=>n+p.seconds,0));
   for(const part of item.interventions){if(part.text)assert.ok(scene.script.includes(part.text));assert.ok(scene.actions.includes(part.cue));if(part.speaker in speakers)speakers[part.speaker]+=part.seconds;}
   if(scene.kind==='video')assert.equal(t,1290);t+=scene.duration;
  }

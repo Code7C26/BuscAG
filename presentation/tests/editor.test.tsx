@@ -37,13 +37,18 @@ test("24 escenas renderizan con títulos, estructura 16:9 y recursos identificad
     const html = renderToStaticMarkup(
       <Slide scene={scene} p={seed} live={live} />,
     );
-    assert.ok(html.includes("slide-header"));
-    assert.ok(html.includes("slide-footer"));
+    const dom = new JSDOM(html);
+    const { document } = dom.window;
+    assert.ok(document.querySelector(`.slide[data-scene-id="${scene.id}"]`));
     const expected=scene.kind==="poll"?(live.polls.find(p=>p.id===(scene.pollId||"object"))?.question||scene.title):scene.title;
-    assert.ok(html.includes(expected.replaceAll("&", "&amp;")),scene.id);
-    if (scene.kind === "reveal") assert.ok(html.includes("DATOS SINTÉTICOS"));
-    if (scene.kind === "video")
-      assert.ok(html.includes("pendiente de incorporar"));
+    assert.equal(document.querySelector("h1")?.textContent,expected,scene.id);
+    if (scene.kind === "reveal") assert.match(html,/Captura · datos ficticios/);
+    if (scene.kind === "video") assert.match(html,/Video original pendiente/);
+    if (["closing","marketing","invite"].includes(scene.kind)) {
+      assert.equal(document.querySelectorAll(".qr > img").length,scene.kind==="closing"?0:1);
+      assert.equal(document.querySelectorAll(".qr button").length,0);
+    }
+    dom.window.close();
   }
 });
 test("editor: duplicar, reordenar, deshacer/rehacer, ocultar y guardar realmente", async () => {

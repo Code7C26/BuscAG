@@ -31,7 +31,7 @@
       "duration": 45,
       "kicker": "ACTO I · EL EXPERIMENTO",
       "title": "Dos personas. Un mismo objetivo.",
-      "subtitle": "Quien pierde. Quien encuentra.",
+      "subtitle": "",
       "bullets": [
         "¿Quién perdió algo importante?",
         "¿Quién encontró algo ajeno?"
@@ -56,8 +56,8 @@
       "kind": "team",
       "duration": 60,
       "kicker": "ACTO I · EL EXPERIMENTO",
-      "title": "BuscAG. Encontrarnos hace la diferencia.",
-      "subtitle": "Valentino Mamonde + Germán Luján",
+      "title": "BuscAG",
+      "subtitle": "",
       "bullets": [
         "Desarrollo + investigación",
         "Marketing + documentación"
@@ -83,7 +83,7 @@
       "duration": 90,
       "kicker": "ACTO II · EL PÚBLICO DECIDE",
       "title": "¿Dónde buscarías primero un objeto perdido?",
-      "subtitle": "El público decide.",
+      "subtitle": "",
       "bullets": [
         "Redes sociales",
         "Grupos de WhatsApp",
@@ -111,7 +111,7 @@
       "duration": 60,
       "kicker": "ACTO II · EL PÚBLICO DECIDE",
       "title": "Una publicación útil.",
-      "subtitle": "Los datos que hacen posible la búsqueda.",
+      "subtitle": "",
       "bullets": [
         "Perdido o encontrado",
         "Foto + título + descripción",
@@ -139,11 +139,11 @@
       "duration": 60,
       "kicker": "ACTO II · EL PÚBLICO DECIDE",
       "title": "Encontrar sin recorrer todo.",
-      "subtitle": "Búsqueda y filtros que se pueden combinar.",
+      "subtitle": "Combiná tus filtros.",
       "bullets": [
         "Texto + categoría + estado",
         "Zona + fechas + autoría",
-        "Recientes / antiguas / distancia"
+        "Fecha o distancia"
       ],
       "speaker": "Germán",
       "script": "",
@@ -166,7 +166,7 @@
       "duration": 60,
       "kicker": "ACTO III · LA SORPRESA PRINCIPAL",
       "title": "¿Qué buscamos juntos?",
-      "subtitle": "Ustedes eligen el caso de la demo.",
+      "subtitle": "",
       "bullets": [
         "Auriculares",
         "Llaves",
@@ -194,7 +194,7 @@
       "duration": 105,
       "kicker": "ACTO III · LA SORPRESA PRINCIPAL",
       "title": "Publicar. Editar. Gestionar.",
-      "subtitle": "Cuenta A · publicación y perfil.",
+      "subtitle": "Cuenta A · Mis publicaciones",
       "bullets": [
         "Guardar y volver a abrir",
         "Mi perfil → Mis publicaciones",
@@ -221,7 +221,7 @@
       "duration": 105,
       "kicker": "ACTO III · LA SORPRESA PRINCIPAL",
       "title": "Buscar también es ubicar.",
-      "subtitle": "Cuenta B · búsqueda, filtros y mapa.",
+      "subtitle": "Cuenta B · Mapa y marcadores",
       "bullets": [
         "Texto y filtros combinados",
         "Marcadores → ficha del objeto",
@@ -248,7 +248,7 @@
       "duration": 105,
       "kicker": "ACTO III · LA SORPRESA PRINCIPAL",
       "title": "Coincidencias y conversación.",
-      "subtitle": "Comparar primero. Contactar después.",
+      "subtitle": "Comparar antes de contactar.",
       "bullets": [
         "Categoría + texto + distancia + fecha",
         "Índice orientativo y motivos",
@@ -275,7 +275,7 @@
       "duration": 105,
       "kicker": "ACTO III · LA SORPRESA PRINCIPAL",
       "title": "Del aviso a la recuperación.",
-      "subtitle": "Avisos internos y confirmación de entrega.",
+      "subtitle": "",
       "bullets": [
         "Avisos → publicación o conversación",
         "Leído y sin leer",
@@ -302,7 +302,7 @@
       "duration": 60,
       "kicker": "ACTO IV · LO QUE EL PÚBLICO NO VE",
       "title": "Entramos al sistema.",
-      "subtitle": "React + TypeScript + Vite + Supabase.",
+      "subtitle": "",
       "bullets": [
         "Componentes y estado",
         "Contratos y construcción",
@@ -328,8 +328,8 @@
       "kind": "code",
       "duration": 60,
       "kicker": "ACTO IV · LO QUE EL PÚBLICO NO VE",
-      "title": "Una sugerencia. Reglas visibles.",
-      "subtitle": "El criterio se puede explicar y revisar.",
+      "title": "Reglas visibles.",
+      "subtitle": "",
       "bullets": [
         "Categoría y estados compatibles",
         "Texto, distancia y fechas",
@@ -356,7 +356,7 @@
       "duration": 60,
       "kicker": "ACTO IV · LO QUE EL PÚBLICO NO VE",
       "title": "La respuesta que no llegó.",
-      "subtitle": "Guardar una vez. Confirmar antes de anunciar éxito.",
+      "subtitle": "",
       "bullets": [
         "Publicación y mensaje con identidad de intento",
         "Reintentar sin crear otro envío",
@@ -383,7 +383,7 @@
       "duration": 60,
       "kicker": "ACTO IV · LO QUE EL PÚBLICO NO VE",
       "title": "Seguridad que se comprueba.",
-      "subtitle": "Cada cuenta opera dentro de sus permisos.",
+      "subtitle": "Cada cuenta tiene sus permisos.",
       "bullets": [
         "Propietario: editar su publicación",
         "Participantes: conversación correcta",
@@ -410,7 +410,7 @@
       "duration": 60,
       "kicker": "ACTO V · ¿Y SI ESTO FUERA MÁS GRANDE?",
       "title": "La utilidad antes que el cobro.",
-      "subtitle": "Base gratuita y opciones comerciales propuestas.",
+      "subtitle": "",
       "bullets": [
         "Publicar y buscar: base gratuita",
         "Destacados: propuesta opcional",
@@ -437,7 +437,7 @@
       "duration": 60,
       "kicker": "ACTO V · ¿Y SI ESTO FUERA MÁS GRANDE?",
       "title": "Poner números es diseñar.",
-      "subtitle": "Presupuesto del informe · pesos argentinos.",
+      "subtitle": "",
       "bullets": [
         "180 h · $1.730.700 de desarrollo",
         "Fijo: $39.250 por mes",
@@ -464,7 +464,7 @@
       "duration": 45,
       "kicker": "ACTO V · ¿Y SI ESTO FUERA MÁS GRANDE?",
       "title": "Crecer después de probar.",
-      "subtitle": "Primero un piloto. Después, más alcance.",
+      "subtitle": "Primero, un piloto.",
       "bullets": [
         "Medir publicaciones y contactos",
         "Confirmar recuperaciones",
@@ -491,7 +491,7 @@
       "duration": 45,
       "kicker": "ACTO V · ¿Y SI ESTO FUERA MÁS GRANDE?",
       "title": "Construir. Revisar. Documentar.",
-      "subtitle": "Git + tareas + pruebas + documentación.",
+      "subtitle": "",
       "bullets": [
         "Investigar → programar → probar",
         "Criterios de aceptación",
@@ -518,7 +518,7 @@
       "duration": 60,
       "kicker": "ACTO V · ¿Y SI ESTO FUERA MÁS GRANDE?",
       "title": "The original film.",
-      "subtitle": "Video original de Valentino y Germán.",
+      "subtitle": "Valentino y Germán",
       "bullets": [
         "60 segundos · inglés · audio original"
       ],
@@ -543,7 +543,7 @@
       "duration": 30,
       "kicker": "ACTO V · ¿Y SI ESTO FUERA MÁS GRANDE?",
       "title": "La marca sale de la pantalla.",
-      "subtitle": "Materiales que llevan a BuscAG.",
+      "subtitle": "Flyers, stickers y tarjetas",
       "bullets": [
         "Flyer + stickers QR + tarjetas",
         "Credenciales + indumentaria + stand"
@@ -568,8 +568,8 @@
       "kind": "vision",
       "duration": 30,
       "kicker": "ACTO VI · EL FINAL INESPERADO",
-      "title": "¿Cuánto tardarías en recuperar algo que perdiste?",
-      "subtitle": "Ahora conocemos el recorrido.",
+      "title": "De la búsqueda al reencuentro.",
+      "subtitle": "¿Y si encontrarlo fuera mucho más fácil?",
       "bullets": [],
       "speaker": "Valentino",
       "script": "",
@@ -592,7 +592,7 @@
       "duration": 45,
       "kicker": "ACTO VI · EL FINAL INESPERADO",
       "title": "Probalo. Revisalo. Mejorémoslo.",
-      "subtitle": "Web + código + documentación.",
+      "subtitle": "Repositorio del proyecto",
       "bullets": [
         "Probar el recorrido",
         "Revisar el código",
@@ -618,7 +618,7 @@
       "kind": "closing",
       "duration": 45,
       "kicker": "ACTO VI · EL FINAL INESPERADO",
-      "title": "¿Y si encontrarlo fuera mucho más fácil?",
+      "title": "BuscAG",
       "subtitle": "Encontrarnos hace la diferencia.",
       "bullets": [
         "BuscAG · Encontrarnos hace la diferencia."

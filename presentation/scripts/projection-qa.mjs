@@ -39,9 +39,7 @@ try {
   const control = async data=>assert.ok((await admin.request.post(origin+'/api/admin/control',{data})).ok(),JSON.stringify(data));
   const select = async i=>{
     await control({action:'scene',id:project.scenes[i].id});
-    const ordinal = String(i+1).padStart(2,'0');
-    const footer = page.locator('.slide-footer > span:last-child').filter({hasText:new RegExp('^'+ordinal+'\\s*/')});
-    const slide = page.locator('.slide').filter({has:footer});
+    const slide = page.locator(`.slide[data-scene-id="${project.scenes[i].id}"]`);
     await slide.waitFor({state:'attached'});
     await slide.locator('.slide-body').evaluate(el=>Promise.allSettled(el.getAnimations().map(a=>a.finished)));
     return slide;
@@ -77,8 +75,8 @@ try {
       const intersect = (a,b)=>a && b && Math.min(a.right,b.right)-Math.max(a.left,b.left)>4 &&
         Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>4;
       for (const [a,b] of [
-        ['.vote-bars','.poll-join > p'],['.poll-offline-warning','.poll-join'],['.slide-copy','.closing-links'],
-        ['.flyer-mini h2','.flyer-mini > small'],['.map-scale','.future-label'],['.slide-footer .chapter-progress','.slide-footer > span:first-child']
+        ['.slide-copy','.qr'],['.poll-results','.qr'],['.slide-copy','.poll-results'],
+        ['.capture-label','.slide-copy'],['.slide-copy','.finale-symbol']
       ]) if(intersect(root.querySelector(a)?.getBoundingClientRect(),root.querySelector(b)?.getBoundingClientRect())) overlap.push([a,b]);
       return {width:stage.width,height:stage.height,bodyHeight:body.height,visibleTextNodes:n,small,outside,overlap};
     });
@@ -111,37 +109,40 @@ try {
     const payload = readQR(await image.screenshot());
     assert.equal(payload,`https://votes.example.org/vote?poll=${id}`);
     const box = await image.boundingBox();
-    assert.ok(box.height >= .60*1080);
+    assert.ok(box.height >= .72*1080 && box.height <= .80*1080);
     await page.waitForTimeout(400);
     assert.deepEqual(await image.boundingBox(),box);
     codes.push({id,payload,height:box.height,unchanged:true});
   }
-  for (const i of [20,22,23]) {
+  for (const [i,url] of [[20,project.links.web],[22,project.links.github],[23,null]]) {
     const slide = await select(i);
-    const visible = slide.locator('.qr > img, .qr-trigger > img');
-    const expected = i===20 ? [project.links.web] : [project.links.web,project.links.github];
-    await visible.first().waitFor();
-    assert.equal(await visible.count(),expected.length);
-    for (const [j,url] of expected.entries()) {
-      assert.equal(readQR(await visible.nth(j).screenshot()),url);
-      let enlargedHeight = null;
-      if (i===20) assert.ok((await visible.nth(j).boundingBox()).height >= .60*1080);
-      else {
-        await slide.locator('.qr-trigger').nth(j).click();
-        const dialog=slide.locator('dialog[open]');
-        await dialog.waitFor();
-        const image=dialog.getByRole('img');
-        assert.equal(readQR(await image.screenshot({path:join(out,`expanded-${i+1}-${j+1}.png`)})),url);
-        enlargedHeight=(await image.boundingBox()).height;
-        assert.ok(enlargedHeight >= .72*1080);
-        await page.keyboard.press('Escape');
-        await dialog.waitFor({state:'hidden'});
-      }
-      codes.push({scene:i+1,payload:url,enlargedHeight});
-    }
+    const visible = slide.locator('.qr > img');
+    assert.equal(await visible.count(),url ? 1 : 0);
+    if (!url) continue;
+    const before = await visible.boundingBox();
+    assert.ok(before.height >= .72*1080 && before.height <= .80*1080);
+    assert.equal(readQR(await visible.screenshot()),url);
+    await page.waitForTimeout(350);
+    assert.deepEqual(await visible.boundingBox(),before);
+    codes.push({scene:i+1,payload:url,height:before.height,unchanged:true});
   }
+  assert.equal(new Set(codes.map(({payload})=>payload)).size,codes.length);
+  const devtools = await context.newCDPSession(page);
+  await devtools.send('Emulation.setCPUThrottlingRate',{rate:3});
+  await select(11);
+  const throttled = await page.evaluate(() => new Promise(resolve => {
+    const intervals = [];
+    let last;
+    const mark = now => {
+      if (last !== undefined) intervals.push(now-last);
+      last = now;
+      if (intervals.length<60) requestAnimationFrame(mark);
+      else resolve({cpuSlowdown:3,p95FrameMs:intervals.sort((a,b)=>a-b)[56]});
+    };
+    requestAnimationFrame(mark);
+  }));
   assert.deepEqual(errors,[]);
-  await writeFile(join(out,'projection-report.json'), JSON.stringify({records,codes,failures},null,2)+'\n');
+  await writeFile(join(out,'projection-report.json'), JSON.stringify({records,codes,failures,throttled},null,2)+'\n');
   if (process.env.BUSCAG_ENFORCE_PROJECTION==='1') assert.deepEqual(failures,[]);
   console.log(`${records.length} encuadres, ${codes.length} QR, hallazgos: ${failures.join(', ')}`);
 } finally {

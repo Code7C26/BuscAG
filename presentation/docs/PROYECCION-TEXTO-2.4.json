@@ -1,0 +1,122 @@
+[
+  {
+    "id": "scene-01",
+    "duration": 45,
+    "text": "¿Cuánto tardarías en recuperar algo que perdiste?Pensá en algo que te importaba.QUIEN BUSCAQUIEN ENCUENTRA"
+  },
+  {
+    "id": "scene-02",
+    "duration": 45,
+    "text": "Dos personas. Un mismo objetivo.QUIEN BUSCAQUIEN ENCUENTRA"
+  },
+  {
+    "id": "scene-03",
+    "duration": 60,
+    "text": "BuscAGValentino MamondeDesarrollo e investigaciónGermán LujánMarketing y documentación"
+  },
+  {
+    "id": "scene-04",
+    "duration": 90,
+    "text": "¿Dónde buscarías primero?ENSAYO · DATOS FICTICIOS16 ficticiosRedes sociales50%Grupos de WhatsApp31%Volver al lugar19%"
+  },
+  {
+    "id": "scene-05",
+    "duration": 60,
+    "text": "Una publicación útil.Perdido o encontradoFoto + título + descripciónCategoría + fechaLugar confirmado"
+  },
+  {
+    "id": "scene-06",
+    "duration": 60,
+    "text": "Encontrar sin recorrer todo.Combiná tus filtros.Texto + categoría + estadoZona + fechas + autoríaFecha o distanciaCaptura · datos ficticios"
+  },
+  {
+    "id": "scene-07",
+    "duration": 60,
+    "text": "¿Qué buscamos juntos?ENSAYO · DATOS FICTICIOS16 ficticiosAuriculares50%Llaves31%Billetera19%"
+  },
+  {
+    "id": "scene-08",
+    "duration": 105,
+    "text": "Publicar. Editar. Gestionar.Cuenta A · Mis publicacionesCaptura · datos ficticiosAbrir MVP ↗"
+  },
+  {
+    "id": "scene-09",
+    "duration": 105,
+    "text": "Buscar también es ubicar.Cuenta B · Mapa y marcadoresCaptura · datos ficticiosAbrir MVP ↗"
+  },
+  {
+    "id": "scene-10",
+    "duration": 105,
+    "text": "Coincidencias y conversación.Comparar antes de contactar.Captura · datos ficticiosAbrir MVP ↗"
+  },
+  {
+    "id": "scene-11",
+    "duration": 105,
+    "text": "Del aviso a la recuperación.SolicitarConfirmar entregaAbrir MVP ↗"
+  },
+  {
+    "id": "scene-12",
+    "duration": 60,
+    "text": "Entramos al sistema.INTERFAZReact · TypeScript · ViteLÓGICACoincidencias · mensajesDATOSSupabase · PostgreSQLSEGURIDADAuth · RLS"
+  },
+  {
+    "id": "scene-13",
+    "duration": 60,
+    "text": "Reglas visibles.matcher.ts if ( lostItem.status !== 'perdido' || foundItem.status !== 'encontrado' ) { return null; }Una sugerencia no prueba propiedad."
+  },
+  {
+    "id": "scene-14",
+    "duration": 60,
+    "text": "La respuesta que no llegó.EnviarRespuesta inciertaReintentar la misma acción"
+  },
+  {
+    "id": "scene-15",
+    "duration": 60,
+    "text": "Seguridad que se comprueba.Cada cuenta tiene sus permisos.ReglasNavegadorDispositivos"
+  },
+  {
+    "id": "scene-16",
+    "duration": 60,
+    "text": "La utilidad antes que el cobro.Publicar y buscarGRATISDestacados opcionalesPatrocinios por validar"
+  },
+  {
+    "id": "scene-17",
+    "duration": 60,
+    "text": "Poner números es diseñar.Presupuesto estimado · ARS$1.730.700Desarrollo · 180 horas$39.250Por mes$479.500Por año · con dominio"
+  },
+  {
+    "id": "scene-18",
+    "duration": 45,
+    "text": "Crecer después de probar.Primero, un piloto.Visión futura"
+  },
+  {
+    "id": "scene-19",
+    "duration": 45,
+    "text": "Construir. Revisar. Documentar.InvestigarProgramarProbarDocumentarGit conserva las decisiones."
+  },
+  {
+    "id": "scene-20",
+    "duration": 60,
+    "text": "The original film.Valentino y GermánVideo original pendiente60 segundos · audio original"
+  },
+  {
+    "id": "scene-21",
+    "duration": 30,
+    "text": "La marca sale de la pantalla.Flyers, stickers y tarjetasAbrí BuscAG"
+  },
+  {
+    "id": "scene-22",
+    "duration": 30,
+    "text": "De la búsqueda al reencuentro.¿Y si encontrarlo fuera mucho más fácil?"
+  },
+  {
+    "id": "scene-23",
+    "duration": 45,
+    "text": "Probalo. Revisalo. Mejorémoslo.Repositorio del proyectoWeb de BuscAG ↗README técnico ↗Manual de usuario ↗Informe completo ↗GitHub · requiere acceso"
+  },
+  {
+    "id": "scene-24",
+    "duration": 45,
+    "text": "BuscAGEncontrarnos hace la diferencia."
+  }
+]

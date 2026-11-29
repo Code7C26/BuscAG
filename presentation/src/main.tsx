@@ -18,6 +18,7 @@ import {
   RotateCcw,
   Wifi,
   WifiOff,
+  X,
 } from "lucide-react";
 import QRCode from "qrcode";
 import {
@@ -69,6 +70,7 @@ function useLive() {
   return { live, online, project, setProject };
 }
 export function QR({ value, label }: { value: string; label?: string }) {
+  const dialog = useRef<HTMLDialogElement>(null);
   const url = useMemo(() => {
     if (!safeLink(value)) return "";
     try {
@@ -89,7 +91,28 @@ export function QR({ value, label }: { value: string; label?: string }) {
   }, [value]);
   return (
     <div className="qr">
-      {url ? <img src={url} alt={"QR: " + (label || value)} /> : <div className="pending">Enlace pendiente</div>}
+      {url ? (
+        <>
+          <button type="button" className="qr-expand" aria-haspopup="dialog"
+            aria-label={"Ampliar QR: " + (label || value)}
+            onClick={() => dialog.current?.showModal()}>
+            <img src={url} alt={"QR: " + (label || value)} />
+            <Maximize aria-hidden="true" />
+          </button>
+          <dialog ref={dialog} className="qr-screen"
+            aria-label={"QR ampliado: " + (label || value)}
+            onKeyDown={e => {
+              if (e.key !== "Escape") return;
+              e.preventDefault();
+              e.stopPropagation();
+              e.currentTarget.close();
+            }}>
+            <button type="button" className="qr-close" aria-label="Cerrar QR ampliado"
+              onClick={() => dialog.current?.close()} autoFocus><X aria-hidden="true" /></button>
+            <img className="qr-full-image" src={url} alt={"QR: " + (label || value)} />
+          </dialog>
+        </>
+      ) : <div className="pending">Enlace pendiente</div>}
       {label && <span>{label}</span>}
     </div>
   );
@@ -142,7 +165,7 @@ function VoteBars({
               {counts && <b>{pct}%</b>}
             </div>
             {counts && <div className="bar-track">
-              <motion.div animate={{ width: pct + "%" }} transition={{ duration: 0.6 }} />
+              <motion.div initial={{ width: 0 }} animate={{ width: pct + "%" }} transition={{ duration: 0.6 }} />
             </div>}
           </div>
         );
@@ -612,6 +635,7 @@ function Presenter({
   }
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
+      if (document.querySelector(".qr-screen[open]")) return;
       if (
         ["INPUT", "TEXTAREA", "SELECT"].includes(
           (e.target as HTMLElement).tagName,
@@ -843,6 +867,7 @@ export function App() {
   }, [privateRoute]);
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
+      if (document.querySelector(".qr-screen[open]")) return;
       if (e.altKey && e.key.toLowerCase() === "e") location.href = "/studio";
       if (e.altKey && e.key.toLowerCase() === "p") location.href = "/presenter";
       if (e.key.toLowerCase() === "f" && !privateRoute)

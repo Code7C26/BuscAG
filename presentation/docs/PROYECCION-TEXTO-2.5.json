@@ -1,0 +1,122 @@
+[
+  {
+    "id": "scene-01",
+    "duration": 45,
+    "text": "¿Cuánto tardarías en recuperar algo que perdiste?Pensá en algo que te importaba.QUIEN BUSCAQUIEN ENCUENTRA"
+  },
+  {
+    "id": "scene-02",
+    "duration": 45,
+    "text": "Dos personas. Un mismo objetivo.Una pérdida y un hallazgo pueden ocurrir cerca, aunque las personas nunca se crucen.QUIEN BUSCAQUIEN ENCUENTRA"
+  },
+  {
+    "id": "scene-03",
+    "duration": 60,
+    "text": "BuscAGUna plataforma comunitaria para recuperar objetos perdidos.Valentino MamondeDesarrollo e investigaciónGermán LujánMarketing y documentación"
+  },
+  {
+    "id": "scene-04",
+    "duration": 90,
+    "text": "¿Dónde buscarías primero?Un voto por navegador. Sin nombre ni correo.ENSAYO · DATOS FICTICIOS16 ficticiosRedes sociales50%Grupos de WhatsApp31%Volver al lugar19%"
+  },
+  {
+    "id": "scene-05",
+    "duration": 60,
+    "text": "Una publicación útil.Una ficha con contexto ayuda a reconocer el objeto y comparar avisos.Perdido o encontradoFoto + título + descripciónCategoría + fechaLugar confirmado"
+  },
+  {
+    "id": "scene-06",
+    "duration": 60,
+    "text": "Encontrar sin recorrer todo.Los criterios se combinan en una misma búsqueda.Texto + categoría + estadoZona + fechas + autoríaFecha o distanciaCaptura · datos ficticios"
+  },
+  {
+    "id": "scene-07",
+    "duration": 60,
+    "text": "¿Qué buscamos juntos?El objeto elegido será el mismo durante toda la demostración.ENSAYO · DATOS FICTICIOS16 ficticiosAuriculares50%Llaves31%Billetera19%"
+  },
+  {
+    "id": "scene-08",
+    "duration": 105,
+    "text": "Publicar. Editar. Gestionar.Desde Mis publicaciones podés reabrir la ficha y corregirla sin crear otra.Captura · datos ficticiosAbrir MVP ↗"
+  },
+  {
+    "id": "scene-09",
+    "duration": 105,
+    "text": "Buscar también es ubicar.Los marcadores ubican publicaciones. Desde cada uno podés abrir la ficha.Captura · datos ficticiosAbrir MVP ↗"
+  },
+  {
+    "id": "scene-10",
+    "duration": 105,
+    "text": "Coincidencias y conversación.La comparación muestra el índice y sus motivos. El chat queda vinculado a la publicación.Captura · datos ficticiosAbrir MVP ↗"
+  },
+  {
+    "id": "scene-11",
+    "duration": 105,
+    "text": "Del aviso a la recuperación.Los avisos abren la ficha o el chat. La recuperación bilateral requiere confirmación.Solicitar devoluciónAceptar o rechazarAbrir MVP ↗"
+  },
+  {
+    "id": "scene-12",
+    "duration": 60,
+    "text": "Entramos al sistema.La interfaz, la lógica y el servidor tienen responsabilidades separadas.INTERFAZReact · TypeScript · ViteLÓGICACoincidencias · mensajesDATOSSupabase · PostgreSQLSEGURIDADAuth · RLS"
+  },
+  {
+    "id": "scene-13",
+    "duration": 60,
+    "text": "Reglas visibles.Primero se descartan avisos incompatibles. Después se ordenan las coincidencias.matcher.ts if ( lostItem.status !== 'perdido' || foundItem.status !== 'encontrado' ) { return null; }Una sugerencia no prueba propiedad."
+  },
+  {
+    "id": "scene-14",
+    "duration": 60,
+    "text": "La respuesta que no llegó.El servidor puede guardar el envío aunque la respuesta se pierda.EnviarRespuesta inciertaReintentar la misma acciónSe conserva el identificador del intento."
+  },
+  {
+    "id": "scene-15",
+    "duration": 60,
+    "text": "Seguridad que se comprueba.El servidor verifica quién puede editar un aviso o acceder a un chat.ReglasDatos inválidos y reintentosNavegadorControles con datos de pruebaDispositivosCuentas y servicios reales"
+  },
+  {
+    "id": "scene-16",
+    "duration": 60,
+    "text": "La utilidad antes que el cobro.Destacados y patrocinios son propuestas de ingresos por validar.Publicar y buscarGRATIS"
+  },
+  {
+    "id": "scene-17",
+    "duration": 60,
+    "text": "Poner números es diseñar.El informe separa la inversión inicial del costo de mantener el servicio.Presupuesto estimado · ARS$1.730.700Desarrollo · 180 horas$39.250Por mes$479.500Por año · con dominio"
+  },
+  {
+    "id": "scene-18",
+    "duration": 45,
+    "text": "Crecer después de probar.En el piloto mediremos publicaciones, contactos y recuperaciones confirmadas.Visión futura"
+  },
+  {
+    "id": "scene-19",
+    "duration": 45,
+    "text": "Construir. Revisar. Documentar.Cada cambio parte de una necesidad y tiene un criterio para comprobarlo.InvestigarProgramarProbarDocumentarGit conserva las decisiones."
+  },
+  {
+    "id": "scene-20",
+    "duration": 60,
+    "text": "The original film.Video original en inglés · Valentino y GermánVideo original pendiente60 segundos · audio original"
+  },
+  {
+    "id": "scene-21",
+    "duration": 30,
+    "text": "La marca sale de la pantalla.Flyers, stickers y tarjetas llevan del material impreso a la aplicación web.Abrí BuscAG"
+  },
+  {
+    "id": "scene-22",
+    "duration": 30,
+    "text": "De la búsqueda al reencuentro.Una ficha clara y un lugar para buscar ordenan el recorrido hasta el contacto."
+  },
+  {
+    "id": "scene-23",
+    "duration": 45,
+    "text": "Probalo. Revisalo. Mejorémoslo.Probá el recorrido y contanos en qué paso encontraste una dificultad.Web de BuscAG ↗README técnico ↗Manual de usuario ↗Informe completo ↗GitHub · requiere acceso"
+  },
+  {
+    "id": "scene-24",
+    "duration": 45,
+    "text": "BuscAGEncontrarnos hace la diferencia."
+  }
+]

@@ -1,4 +1,4 @@
-# BUSCAG — EL EXPERIMENTO · versión aula 2.4.0
+# BUSCAG — EL EXPERIMENTO · versión aula 2.5.0
 
 Reconstrucción de 24 escenas en seis actos, 25:00 nominales y video original reservado 21:30–22:30. React/TypeScript/Vite/Motion, Canvas limitado y SVG/CSS. Fuente, imágenes, guion y recursos locales. Se conservan Studio, presentador, backups, IndexedDB, import/export y el iniciador Windows con la corrección de rutas estáticas 1.0.1.
 
@@ -22,7 +22,7 @@ npm run build
 npm test
 npm run test:portable
 npm run verify:qr
-node scripts/scene-text-qa.mjs docs/PROYECCION-TEXTO-2.4.json
+node scripts/scene-text-qa.mjs docs/PROYECCION-TEXTO-2.5.json
 node scripts/projection-qa.mjs
 npm run test:classroom
 npm run pack:windows
@@ -47,8 +47,8 @@ Guion completo y PDF: docs/Guion_BuscAG_Valentino_German_25min.pdf. Cambios: doc
 
 ## Proyección cinematográfica
 
-La edición 2.4 toma como referencia el commit `1c0445498590b0e5b1079c2054559b0f1d1b7646`. El guion privado, los actos y los tiempos conservan sus valores. El texto de proyección se abrevia para acompañar el relato. La apertura recoge el negro y el azul del anuncio. El minuto de video previsto en el guion se conserva en la escena 20. Su espacio multimedia mantiene la configuración y el contenido del proyecto de origen.
+La edición 2.5 conserva el guion privado, los actos y la duración de la edición 2.4 (`bfc9d91`). Recupera explicaciones de la 2.3 para que se entiendan los pasos de la demostración, los permisos, la validación y el piloto sin perder espacio de lectura. La [comparación visual](docs/COMPARACION-2.3-2.4-2.5.pdf) muestra las 24 escenas de las tres versiones. La apertura recoge el negro y el azul del anuncio. El minuto de video previsto en el guion se conserva en la escena 20. Su espacio multimedia mantiene la configuración y el contenido del proyecto de origen.
 
-La composición de proyección está en `src/projection.css`. Inter, la brújula, las capturas y los fotogramas del anuncio se sirven localmente. Los QR son vectoriales, con cuatro módulos blancos de margen. Cada QR ocupa desde el inicio aproximadamente el 73 % de la altura del escenario. Los QR de votación aparecen en sus encuestas, el de la app en la escena 21 y el del repositorio en la escena 23. Se muestran estáticos, sin controles de ampliación. El cierre dedica la pantalla al símbolo y al lema de BuscAG. La proyección conserva el avance manual. Elegir **Rendimiento bajo** en Studio o reducir movimiento desde el sistema desactiva la animación del escenario.
+La composición de proyección está en `src/projection.css`. Inter, la brújula, las capturas y los fotogramas del anuncio se sirven localmente. Los QR son vectoriales, con cuatro módulos blancos de margen. Cada QR ocupa desde el inicio aproximadamente el 73 % de la altura del escenario. Los QR de votación aparecen en sus encuestas, el de la app en la escena 21 y el del repositorio en la escena 23. Hacé clic en cualquier QR para ampliarlo sobre fondo blanco hasta el 92 % de la altura en 16:9. Escape o el botón de cierre devuelven el foco al QR original y conservan la escena. La votación sigue recibiendo actualizaciones mientras el código está ampliado. El cierre dedica la pantalla al símbolo y al lema de BuscAG. La proyección conserva el avance manual. Elegir **Rendimiento bajo** en Studio o reducir movimiento desde el sistema desactiva la animación del escenario.
 
 `projection-qa.mjs` guarda capturas y métricas a 1920×1080 y 1280×720 en `generated/projection/`. Usa un servicio de votación aislado y decodifica los QR directamente desde el navegador. La comprobación física de distancia, iluminación y teléfonos depende del salón.

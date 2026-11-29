@@ -100,31 +100,53 @@ try {
   const setup = await admin.request.put(origin+'/api/admin/voting',{data:{origin:'https://votes.example.org',adminKey:'synthetic-worker-admin-key-32-characters-minimum'}});
   assert.ok(setup.ok());
   await control({action:'rehearsal',value:false});
+  async function verifyQR(slide, name, url, useEscape, whileOpen) {
+    const trigger = slide.locator('.qr-expand');
+    const inline = trigger.locator('img');
+    assert.equal(await inline.count(),1);
+    const before = await inline.boundingBox();
+    assert.ok(before.height >= .72*1080 && before.height <= .80*1080);
+    assert.equal(readQR(await inline.screenshot()),url);
+    const node = await slide.elementHandle();
+    await trigger.click();
+    const modal = slide.getByRole('dialog');
+    const qr = modal.getByRole('img');
+    const expanded = await qr.boundingBox();
+    assert.ok(expanded.height >= .9*1080 && expanded.height <= .95*1080);
+    assert.equal(readQR(await qr.screenshot({path:join(out,`ampliado-${name}.png`)})),url);
+    assert.equal(await modal.evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(255, 255, 255)');
+    await page.keyboard.press('ArrowRight');
+    await page.keyboard.press('Alt+e');
+    assert.equal(new URL(page.url()).pathname,'/');
+    await whileOpen?.();
+    assert.deepEqual(await qr.boundingBox(),expanded);
+    if(useEscape) await page.keyboard.press('Escape');
+    else await modal.getByRole('button',{name:'Cerrar QR ampliado'}).click();
+    await modal.waitFor({state:'hidden'});
+    assert.equal(await slide.evaluate((el,previous)=>el===previous,node),true,'Se mantuvo la misma instancia de la escena');
+    assert.deepEqual(await inline.boundingBox(),before);
+    assert.equal(await trigger.evaluate(el=>document.activeElement===el),true);
+    codes.push({name,payload:url,height:before.height,expandedHeight:expanded.height,exit:useEscape?'Escape':'Botón'});
+  }
   for (const [i,id] of [[3,'search'],[6,'object']]) {
     const slide = await select(i);
-    const image = slide.locator('.poll-join .qr img');
-    await image.waitFor();
-    await page.waitForTimeout(650);
+    await slide.locator('.qr-expand').waitFor();
+    await control({action:'poll',id,open:true,reveal:false});
+    await slide.getByText('VOTACIÓN ABIERTA',{exact:true}).waitFor();
     await measure(slide,`1920-qr-${id}`,1920);
-    const payload = readQR(await image.screenshot());
-    assert.equal(payload,`https://votes.example.org/vote?poll=${id}`);
-    const box = await image.boundingBox();
-    assert.ok(box.height >= .72*1080 && box.height <= .80*1080);
-    await page.waitForTimeout(400);
-    assert.deepEqual(await image.boundingBox(),box);
-    codes.push({id,payload,height:box.height,unchanged:true});
+    await verifyQR(slide,id,`https://votes.example.org/vote?poll=${id}`,i===3, async()=>{
+      await control({action:'poll',id,open:false,reveal:true});
+      await slide.getByText('Todavía no hay votos.',{exact:true}).waitFor();
+    });
+    await slide.getByText(/^VOTACIÓN CERRADA/).waitFor();
+    const widths = await slide.locator('.bar-track > div').evaluateAll(elements=>elements.map(el=>el.getBoundingClientRect().width));
+    assert.deepEqual(widths,[0,0,0],'Una encuesta sin votos no debe mostrar barras llenas al revelar');
+    await measure(slide,`1920-resultados-${id}`,1920);
   }
   for (const [i,url] of [[20,project.links.web],[22,project.links.github],[23,null]]) {
     const slide = await select(i);
-    const visible = slide.locator('.qr > img');
-    assert.equal(await visible.count(),url ? 1 : 0);
-    if (!url) continue;
-    const before = await visible.boundingBox();
-    assert.ok(before.height >= .72*1080 && before.height <= .80*1080);
-    assert.equal(readQR(await visible.screenshot()),url);
-    await page.waitForTimeout(350);
-    assert.deepEqual(await visible.boundingBox(),before);
-    codes.push({scene:i+1,payload:url,height:before.height,unchanged:true});
+    if (url) await verifyQR(slide,String(i+1),url,i===20);
+    else assert.equal(await slide.locator('.qr-expand').count(),0);
   }
   assert.equal(new Set(codes.map(({payload})=>payload)).size,codes.length);
   const devtools = await context.newCDPSession(page);

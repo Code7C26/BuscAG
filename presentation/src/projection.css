@@ -527,3 +527,79 @@
   from { opacity:0; transform:scaleX(0); }
   to { opacity:1; transform:none; }
 }
+
+/* Keep supporting copy at projection size and use the width already reserved for text. */
+.cinema-slide .slide-copy > .subtitle { max-width:100%; }
+.cinema-slide.kind-vision .subtitle { max-width:35cqw; }
+.cinema-slide .test-spectrum p { margin-top:.45cqw; color:var(--film-mist); }
+.cinema-slide.kind-poll .slide-copy > .subtitle { margin-top:.85cqw; }
+.cinema-slide.kind-poll .poll-join .qr { height:auto; }
+
+.qr-expand, .qr-expand:hover:not(:disabled) {
+  display:block;
+  position:relative;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:#fff;
+}
+.qr-expand > svg { display:none; }
+.cinema-slide .qr-expand > svg {
+  display:block;
+  position:absolute;
+  right:0;
+  top:calc(100% + .62cqw);
+  width:2.05cqw;
+  height:2.05cqw;
+  padding:.34cqw;
+  border:1px solid #83b1d9;
+  border-radius:.35cqw;
+  color:#eaf4ff;
+  background:#081a33;
+}
+.qr-expand:focus-visible, .qr-close:focus-visible { outline:3px solid #248dff; }
+.qr-screen {
+  position:fixed;
+  inset:0;
+  width:100dvw;
+  height:100dvh;
+  max-width:none;
+  max-height:none;
+  margin:0;
+  padding:0;
+  border:0;
+  overflow:hidden;
+  background:#fff;
+  color:#081a33;
+}
+.qr-screen[open] { display:grid; place-items:center; }
+.qr-screen::backdrop { background:#fff; }
+.qr-screen > .qr-full-image {
+  display:block;
+  width:min(92dvh, 94dvw)!important;
+  height:min(92dvh, 94dvw)!important;
+  max-width:none;
+  max-height:none;
+  border-radius:0;
+  image-rendering:pixelated;
+}
+.qr-screen > .qr-close {
+  position:absolute;
+  z-index:1;
+  top:12px;
+  right:12px;
+  width:clamp(48px,6dvh,72px);
+  height:clamp(48px,6dvh,72px);
+  padding:0;
+  border:2px solid #081a33;
+  background:#081a33;
+  color:#fff;
+}
+.qr-screen > .qr-close:hover { background:#12365b; }
+.qr-screen > .qr-close svg { width:58%; height:58%; }
+@media (max-aspect-ratio: 4/3) {
+  .qr-screen > .qr-full-image {
+    width:min(calc(100dvh - 9rem),94dvw)!important;
+    height:min(calc(100dvh - 9rem),94dvw)!important;
+  }
+}

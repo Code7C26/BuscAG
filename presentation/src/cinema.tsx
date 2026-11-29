@@ -51,19 +51,18 @@ export function CinemaVisual({scene:s,p,live,fallback,customMedia}:{
     <div className="delivery-trace">
       <div><strong>Enviar</strong></div><i/>
       <div className="timeout"><strong>Respuesta incierta</strong></div><i/>
-      <div><strong>Reintentar la misma acción</strong></div>
+      <div><strong>Reintentar la misma acción</strong><small>Se conserva el identificador del intento.</small></div>
     </div>
   );
   if (s.kind === 'testing') return (
     <div className="test-spectrum">
-      {['Reglas','Navegador','Dispositivos'].map(v => <div key={v}><h3>{v}</h3></div>)}
+      {[['Reglas','Datos inválidos y reintentos'],['Navegador','Controles con datos de prueba'],['Dispositivos','Cuentas y servicios reales']].map(([title,detail]) => <div key={title}><h3>{title}</h3><p>{detail}</p></div>)}
     </div>
   );
   if (s.kind === 'value') return (
     <div className="value-orbit">
       <div className="value-core"><span>Publicar y buscar</span><strong>GRATIS</strong></div>
-      <p className="value-feature one">Destacados opcionales</p>
-      <p className="value-feature two">Patrocinios por validar</p>
+
       <div className="business-ring" aria-hidden="true"/>
     </div>
   );
@@ -113,7 +112,7 @@ export function CinemaVisual({scene:s,p,live,fallback,customMedia}:{
         ) : (
           <div className="recovery-functional">
             <Icon aria-hidden="true"/>
-            <div className="bilateral-scene"><p>Solicitar</p><i/><p>Confirmar entrega</p></div>
+            <div className="bilateral-scene"><p>Solicitar devolución</p><i/><p>Aceptar o rechazar</p></div>
           </div>
         )}
         <a className="primary" href={p.links.demo || p.links.web} target="buscag-demo" rel="noreferrer">Abrir MVP ↗</a>

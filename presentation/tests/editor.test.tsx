@@ -45,8 +45,8 @@ test("24 escenas renderizan con títulos, estructura 16:9 y recursos identificad
     if (scene.kind === "reveal") assert.match(html,/Captura · datos ficticios/);
     if (scene.kind === "video") assert.match(html,/Video original pendiente/);
     if (["closing","marketing","invite"].includes(scene.kind)) {
-      assert.equal(document.querySelectorAll(".qr > img").length,scene.kind==="closing"?0:1);
-      assert.equal(document.querySelectorAll(".qr button").length,0);
+      assert.equal(document.querySelectorAll(".qr-expand > img").length,scene.kind==="closing"?0:1);
+      assert.equal(document.querySelectorAll(".qr-screen:not([open]) .qr-close").length,scene.kind==="closing"?0:1);
     }
     dom.window.close();
   }
